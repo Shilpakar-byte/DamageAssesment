@@ -19,15 +19,13 @@ Users can upload Sentinel satellite images to generate flood extent maps using N
 
 ## Technologies
 
-- Python
+- typescript
 - Sentinel Satellite Imagery
 - Remote Sensing and GIS
 - GeoPandas
 - Rasterio
 - NumPy
 - GDAL
-- Streamlit
-- Folium
 
 ## Workflow
 
